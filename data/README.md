@@ -1,0 +1,1 @@
+Place the five pairs_fold*.pkl files, molecules.csv, and encoder_pretrain_contrastive.pt in the data root used with --root. The raw expression data and trained weights are not redistributed in this repository. Confirm data licenses before sharing them.

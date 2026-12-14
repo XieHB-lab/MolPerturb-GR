@@ -1,0 +1,1 @@
+Place the trained best_GatedResidual_fold0.pt through best_GatedResidual_fold4.pt checkpoints here if you choose to distribute them. The encoder checkpoint is separate. Large binary files are better distributed via GitHub Releases or Zenodo than committed to Git history.

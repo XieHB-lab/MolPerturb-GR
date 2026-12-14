@@ -1,0 +1,1 @@
+Create an input CSV with a `SMILES` column and all 977 expression columns in the exact training gene order. Do not use arbitrary gene names or reordered columns; obtain the authoritative order from the original expression.csv used for training.
